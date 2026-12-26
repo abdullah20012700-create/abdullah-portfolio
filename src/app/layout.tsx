@@ -34,6 +34,17 @@ try {
 }
 const googleVerification =
   process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim() || undefined;
+const bingVerification =
+  process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION?.trim() || undefined;
+const verification: Metadata["verification"] | undefined =
+  googleVerification || bingVerification
+    ? {
+        ...(googleVerification ? { google: googleVerification } : {}),
+        ...(bingVerification
+          ? { other: { "msvalidate.01": bingVerification } }
+          : {}),
+      }
+    : undefined;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -103,9 +114,7 @@ export const metadata: Metadata = {
       "Backend & Full-Stack Developer (JS, TS, Node.js, React, Next.js, HTML5, CSS3, PostgreSQL, MongoDB) — Alexandria University.",
     images: ["/opengraph-image.png"],
   },
-  ...(googleVerification
-    ? { verification: { google: googleVerification } }
-    : {}),
+  ...(verification ? { verification } : {}),
   robots: {
     index: true,
     follow: true,
