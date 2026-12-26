@@ -1,0 +1,193 @@
+{
+  "profile": {
+    "name": {
+      "en": "Abdullah",
+      "ar": "عبدالله"
+    },
+    "roleTitle": {
+      "en": "Backend & Full-Stack Developer",
+      "ar": "مطور Backend و Full-Stack"
+    },
+    "tagline": {
+      "en": "JS • TS • Node.js • React • Next.js",
+      "ar": "JS • TS • Node.js • React • Next.js"
+    },
+    "bio": {
+      "en": "I design and build secure, scalable APIs and modern full-stack web applications using JavaScript, TypeScript, Node.js, React, and Next.js, with responsive HTML5 and CSS3 interfaces. Focused on clean architecture, high performance, and reliable deployment.",
+      "ar": "أصمم وأبني أنظمة خلفية (APIs) آمنة وقابلة للتوسع وتطبيقات ويب متكاملة باستخدام JavaScript و TypeScript و Node.js و React و Next.js مع واجهات متجاوبة بـ HTML5 و CSS3، مع التركيز على كود منظم وأداء عالٍ ونشر موثوق."
+    },
+    "location": {
+      "en": "Alexandria, Egypt",
+      "ar": "الإسكندرية، مصر"
+    },
+    "availability": {
+      "en": "Available for Backend & Full-Stack Projects",
+      "ar": "متاح لمشاريع Backend و Full-Stack"
+    },
+    "cvUrl": "/api/cv",
+    "yearsExperience": "3+"
+  },
+  "education": {
+    "degree": {
+      "en": "Bachelor of Management Information Systems (MIS)",
+      "ar": "بكالوريوس نظم ومعلومات إدارية"
+    },
+    "institution": {
+      "en": "Alexandria University",
+      "ar": "جامعة الإسكندرية"
+    },
+    "graduationYear": "2024",
+    "location": {
+      "en": "Alexandria, Egypt",
+      "ar": "الإسكندرية، مصر"
+    },
+    "highlights": {
+      "en": [
+        "Strong foundation in software engineering, database systems, and enterprise architecture.",
+        "Built and deployed full-stack web applications using Node.js, React, Next.js, PostgreSQL, SQL, and MongoDB.",
+        "Solid grounding in systems analysis, application security fundamentals, and relational data modeling."
+      ],
+      "ar": [
+        "تركيز على هندسة البرمجيات وقواعد البيانات وتصميم الأنظمة المؤسسية.",
+        "تصميم وتنفيذ أنظمة ويب متكاملة باستخدام Node.js و React و Next.js وقواعد بيانات PostgreSQL و SQL و MongoDB.",
+        "أساس قوي في تحليل الأنظمة وحماية التطبيقات وتصميم قواعد البيانات العلائقية."
+      ]
+    }
+  },
+  "skills": [
+    {
+      "id": "sk-js",
+      "name": "JavaScript (ES2024)",
+      "category": "backend",
+      "level": 90
+    },
+    {
+      "id": "sk-ts",
+      "name": "TypeScript",
+      "category": "backend",
+      "level": 88
+    },
+    {
+      "id": "sk-node",
+      "name": "Node.js",
+      "category": "backend",
+      "level": 90
+    },
+    {
+      "id": "sk-express",
+      "name": "Express.js & Fastify",
+      "category": "backend",
+      "level": 85
+    },
+    {
+      "id": "sk-rest",
+      "name": "REST & GraphQL APIs",
+      "category": "backend",
+      "level": 84
+    },
+    {
+      "id": "sk-react",
+      "name": "React",
+      "category": "frontend",
+      "level": 86
+    },
+    {
+      "id": "sk-nextjs",
+      "name": "Next.js",
+      "category": "frontend",
+      "level": 84
+    },
+    {
+      "id": "sk-html",
+      "name": "HTML5",
+      "category": "frontend",
+      "level": 90
+    },
+    {
+      "id": "sk-css",
+      "name": "CSS3",
+      "category": "frontend",
+      "level": 86
+    },
+    {
+      "id": "sk-tailwind",
+      "name": "Tailwind CSS",
+      "category": "frontend",
+      "level": 85
+    },
+    {
+      "id": "sk-postgres",
+      "name": "PostgreSQL & Supabase",
+      "category": "database",
+      "level": 84
+    },
+    {
+      "id": "sk-mongo",
+      "name": "MongoDB",
+      "category": "database",
+      "level": 82
+    },
+    {
+      "id": "sk-redis",
+      "name": "Redis Caching",
+      "category": "database",
+      "level": 76
+    },
+    {
+      "id": "sk-git",
+      "name": "Git & GitHub Actions",
+      "category": "devops",
+      "level": 86
+    },
+    {
+      "id": "sk-security",
+      "name": "JWT, OAuth & OWASP",
+      "category": "devops",
+      "level": 84
+    },
+    {
+      "id": "sk-docker",
+      "name": "Docker & CI/CD",
+      "category": "devops",
+      "level": 76
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-bilingual-portfolio",
+      "slug": "bilingual-interactive-portfolio-cms",
+      "title": {
+        "en": "Bilingual Interactive Portfolio & Owner CMS",
+        "ar": "موقع شخصي ثنائي اللغة ولوحة تحكم خاصة"
+      },
+      "description": {
+        "en": "Production-ready bilingual (AR RTL / EN LTR) CV and portfolio platform built with frosted glassmorphism, an interactive AI cloud companion, WhatsApp QR contact hub, downloadable categorized CV, and a hidden JWT/bcrypt-protected CMS with Zod validation, rate limiting, and Supabase support.",
+        "ar": "منصة سيرة ذاتية ومعرض أعمال ثنائية اللغة (عربي RTL / إنجليزي LTR) بتصميم زجاجي مصنّفر، وسحابة ذكية تفاعلية، وكود QR للواتساب، وملف سيرة ذاتية منظم للتحميل، ولوحة تحكم مخفية محمية بـ JWT و bcrypt و Zod و Rate Limiting مع دعم Supabase."
+      },
+      "category": "fullstack",
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Node.js",
+        "Supabase"
+      ],
+      "liveUrl": "https://abdullah-portfolio-clean.vercel.app",
+      "githubUrl": "",
+      "featured": true,
+      "order": 1
+    }
+  ],
+  "social": {
+    "github": "https://github.com/abdullah20012700-create",
+    "linkedin": "https://www.linkedin.com/in/abdullah-kamel-3394b9430/",
+    "email": "abdullah20012700@gmail.com",
+    "whatsappNumber": "201550718845",
+    "whatsappMessage": {
+      "en": "Hello! I visited your portfolio and would like to discuss a project.",
+      "ar": "أهلاً! شفت البورتفوليو بتاعك وحابب نتكلم عن مشروع جديد."
+    }
+  },
+  "updatedAt": "2026-12-23T14:10:00.000Z"
+}

@@ -1,0 +1,256 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #d9dddc;
+    min-height: 100%;
+  }
+
+  body {
+    position: relative;
+    color: #242625;
+    background:
+      radial-gradient(ellipse 62% 52% at 10% 8%, rgba(70, 103, 108, 0.34), transparent 62%),
+      radial-gradient(ellipse 56% 48% at 90% 14%, rgba(203, 197, 171, 0.62), transparent 60%),
+      radial-gradient(ellipse 54% 46% at 18% 82%, rgba(144, 123, 102, 0.34), transparent 58%),
+      radial-gradient(ellipse 60% 50% at 86% 78%, rgba(70, 103, 108, 0.28), transparent 60%),
+      radial-gradient(ellipse 46% 36% at 50% 48%, rgba(47, 35, 21, 0.08), transparent 65%),
+      linear-gradient(155deg, #d9dddc 0%, #e5e5dc 48%, #cbc5ab 100%);
+    background-attachment: fixed;
+    overflow-x: hidden;
+    min-height: 100vh;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+
+  /* Keep form controls usable for visitors and CMS owner */
+  input,
+  textarea,
+  select,
+  [contenteditable="true"] {
+    user-select: text;
+    -webkit-user-select: text;
+    -webkit-touch-callout: default;
+  }
+
+  img,
+  svg,
+  canvas,
+  .protected-asset {
+    -webkit-user-drag: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+
+  .protected-media {
+    pointer-events: none;
+  }
+
+  /* Ambient architectural color shapes behind frosted glass for visible refraction */
+  body::before,
+  body::after {
+    content: "";
+    position: fixed;
+    pointer-events: none;
+    z-index: -1;
+    border-radius: 9999px;
+    filter: blur(80px);
+    will-change: transform;
+  }
+
+  body::before {
+    top: -120px;
+    inset-inline-start: -100px;
+    width: 460px;
+    height: 460px;
+    background: radial-gradient(
+      circle,
+      rgba(70, 103, 108, 0.42) 0%,
+      rgba(144, 123, 102, 0.16) 58%,
+      transparent 75%
+    );
+  }
+
+  body::after {
+    bottom: -140px;
+    inset-inline-end: -100px;
+    width: 520px;
+    height: 520px;
+    background: radial-gradient(
+      circle,
+      rgba(203, 197, 171, 0.65) 0%,
+      rgba(47, 35, 21, 0.22) 55%,
+      transparent 76%
+    );
+  }
+
+  [dir="rtl"] body {
+    font-family: var(--font-cairo), var(--font-inter), system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  /* Multi-layered frosted glass panel */
+  .glass-panel {
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.56) 0%,
+      rgba(217, 221, 220, 0.42) 48%,
+      rgba(203, 197, 171, 0.28) 100%
+    );
+    backdrop-filter: blur(22px) saturate(145%);
+    -webkit-backdrop-filter: blur(22px) saturate(145%);
+    border: 1px solid rgba(255, 255, 255, 0.58);
+    border-top-color: rgba(255, 255, 255, 0.82);
+    border-inline-start-color: rgba(255, 255, 255, 0.72);
+    border-bottom-color: rgba(144, 123, 102, 0.28);
+    @apply shadow-glass;
+  }
+
+  /* Frosted interactive glass card */
+  .glass-card {
+    background: linear-gradient(
+      140deg,
+      rgba(255, 255, 255, 0.5) 0%,
+      rgba(217, 221, 220, 0.34) 52%,
+      rgba(203, 197, 171, 0.24) 100%
+    );
+    backdrop-filter: blur(20px) saturate(140%);
+    -webkit-backdrop-filter: blur(20px) saturate(140%);
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-top-color: rgba(255, 255, 255, 0.78);
+    border-inline-start-color: rgba(255, 255, 255, 0.68);
+    border-bottom-color: rgba(144, 123, 102, 0.26);
+    @apply shadow-glass transition-all duration-300;
+  }
+
+  .glass-card:hover {
+    background: linear-gradient(
+      140deg,
+      rgba(255, 255, 255, 0.66) 0%,
+      rgba(217, 221, 220, 0.46) 52%,
+      rgba(203, 197, 171, 0.32) 100%
+    );
+    border-top-color: rgba(255, 255, 255, 0.92);
+    border-bottom-color: rgba(70, 103, 108, 0.32);
+    @apply shadow-glass-hover -translate-y-0.5;
+  }
+
+  /* Subtle recessed glass chip / nested tile */
+  .glass-tile {
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.44) 0%,
+      rgba(217, 221, 220, 0.28) 100%
+    );
+    backdrop-filter: blur(12px) saturate(130%);
+    -webkit-backdrop-filter: blur(12px) saturate(130%);
+    border: 1px solid rgba(255, 255, 255, 0.62);
+    border-bottom-color: rgba(144, 123, 102, 0.22);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.72);
+  }
+
+  /* Smoked deep-espresso glass accent (#2F2315 / #242625) */
+  .glass-espresso {
+    background: linear-gradient(
+      135deg,
+      rgba(47, 35, 21, 0.9) 0%,
+      rgba(36, 38, 37, 0.92) 100%
+    );
+    backdrop-filter: blur(14px) saturate(135%);
+    -webkit-backdrop-filter: blur(14px) saturate(135%);
+    border: 1px solid rgba(203, 197, 171, 0.28);
+    border-top-color: rgba(234, 230, 217, 0.36);
+    box-shadow:
+      0 10px 26px -8px rgba(47, 35, 21, 0.42),
+      inset 0 1px 0 rgba(234, 230, 217, 0.18);
+  }
+
+  /* Frosted input control */
+  .glass-input {
+    background: rgba(255, 255, 255, 0.54);
+    backdrop-filter: blur(14px) saturate(130%);
+    -webkit-backdrop-filter: blur(14px) saturate(130%);
+    border: 1px solid rgba(144, 123, 102, 0.34);
+    box-shadow: inset 0 1px 2px rgba(47, 35, 21, 0.05);
+    @apply w-full rounded-xl px-4 py-2.5 text-charcoal-900 placeholder:text-taupe-500 outline-none transition focus:border-tealglass-500 focus:bg-white/75 focus:ring-2 focus:ring-tealglass-500/25;
+  }
+
+  /* Primary smoked-teal & charcoal glass button */
+  .btn-royal {
+    background: linear-gradient(
+      135deg,
+      rgba(70, 103, 108, 0.94) 0%,
+      rgba(36, 38, 37, 0.96) 100%
+    );
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-bottom-color: rgba(47, 35, 21, 0.45);
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold text-mist-50 shadow-glass-btn transition-all duration-200 hover:brightness-110 hover:shadow-glass-hover active:scale-[0.98] disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+
+  /* Secondary frosted mist/sand glass button */
+  .btn-ice {
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.62) 0%,
+      rgba(217, 221, 220, 0.42) 100%
+    );
+    backdrop-filter: blur(14px) saturate(135%);
+    -webkit-backdrop-filter: blur(14px) saturate(135%);
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    border-bottom-color: rgba(144, 123, 102, 0.34);
+    box-shadow: 0 4px 14px -4px rgba(36, 38, 37, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold text-charcoal-900 transition-all duration-200 hover:bg-white/80 hover:border-tealglass-500/45 hover:text-tealglass-700 active:scale-[0.98];
+  }
+}
+
+.cloud-glide {
+  transition:
+    transform 680ms cubic-bezier(0.22, 1.32, 0.36, 1),
+    opacity 320ms ease;
+}
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  body::after {
+    content: "Protected Portfolio — Use the official Download CV button on the website.";
+    visibility: visible !important;
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 700;
+    color: #242625;
+    background: #d9dddc;
+    text-align: center;
+    padding: 32px;
+    filter: none !important;
+    width: auto;
+    height: auto;
+    border-radius: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .cloud-glide,
+  .animate-float-slow,
+  .animate-cloud-blink,
+  .animate-fade-slide {
+    animation: none !important;
+    transition: none !important;
+  }
+}

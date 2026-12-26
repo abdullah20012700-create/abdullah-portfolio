@@ -1,0 +1,50 @@
+{
+  "name": "alexandria-fullstack-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-ready, bilingual (AR RTL / EN LTR) interactive CV & Portfolio with frosted-ice glassmorphism, floating AI Cloud companion, hidden CMS, and security hardening.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "hash-password": "node scripts/hash-password.mjs",
+    "audit:check": "npm audit --audit-level=high"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.3.1",
+    "lucide-react": "^0.468.0",
+    "next": "^16.5.3",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^24.0.0",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.39.0",
+    "eslint-config-next": "^16.5.3",
+    "jsdom": "^31.3.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.0",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

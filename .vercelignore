@@ -1,0 +1,13 @@
+node_modules
+.next
+.git
+.env*
+coverage
+*.zip
+*.bat
+*.sql
+*.log
+tsconfig.tsbuildinfo
+data/portfolio.json
+data/portfolio.backup.json
+data/contact-messages.json

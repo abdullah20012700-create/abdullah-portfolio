@@ -1,0 +1,44 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Next.js build output
+/.next/
+/out/
+
+# Testing / Coverage
+/coverage
+
+# Env files (NEVER commit secrets)
+.env
+.env*.local
+.env.production
+/.vercel
+
+# Local owner-only Windows launchers & deploy zip (stay inside your local folder)
+/open-admin-panel.bat
+/setup-admin-password.bat
+/abdullah-portfolio-clean.zip
+
+# Local runtime CMS data & backups (keep portfolio.seed.json tracked)
+/data/portfolio.json
+/data/portfolio.backup.json
+/data/contact-messages.json
+/data/*.tmp
+backup-*.sql
+portfolio-snapshot-*.json
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tsbuildinfo
+next-env.d.ts
